@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#17242a" />
+    <meta name="description" content="Begin as a human. Become a colossus. Explore a living archipelago that bends, breaks, and remembers every step." />
+    <title>Colossus — The world gets smaller</title>
+    <style>
+      /* Keep startup and retry usable even when the stylesheet download fails. */
+      [hidden]{display:none!important}body{margin:0;background:#17242a;color:#f0eddc}
+      #loading,#error{position:fixed;inset:0;z-index:20;background:#17242a;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:system-ui,sans-serif;padding:24px}
+      #loading>span{font-size:48px;letter-spacing:.14em}#loading p{font-size:12px;opacity:.7}
+      /* Same local splash artwork on startup and entry. The bar reflects actual stage completion. */
+      #app>#loading{background-color:#14232f;background-image:linear-gradient(180deg,#16283d35 0%,transparent 26%,#101e3070 63%,#101e30f5 100%),url('/colossus-faceoff.webp');background-size:cover;background-position:center;justify-content:flex-end;padding:24px 24px max(48px,calc(8vh + env(safe-area-inset-bottom)));color:#f8fcfb;box-sizing:border-box}
+      #app>#loading>span{font:900 clamp(34px,7vw,55px)/1 system-ui,sans-serif;font-style:italic;letter-spacing:-.05em;color:#f8fcfb;text-shadow:2px 3px 0 #132131}
+      #app>#loading #load-status{font:700 14px/1.3 system-ui,sans-serif;color:#fff;opacity:1;margin:14px 0 0;text-shadow:0 2px 5px #000}
+      #app>#loading .loading-track{width:min(360px,80vw);height:8px;margin-top:14px;border:1px solid #b6d2de80;background:#1c334b;border-radius:12px;overflow:hidden}
+      #app>#loading .loading-track i{display:block;height:100%;width:3%;animation:none;transform:none;background:#ffc276;border-radius:12px;transition:width .35s ease-out}
+      #app>#intro{background-color:#14232f;background-image:linear-gradient(90deg,#102339e8 0%,#102339aa 32%,#10233925 65%,#10233932 100%),linear-gradient(0deg,#102339b5,transparent 26%,transparent 80%,#10233964),url('/colossus-faceoff.webp');background-size:cover;background-position:center}
+      @media (max-aspect-ratio:3/4){
+        #app>#loading{background-image:linear-gradient(180deg,#14232f20 0%,transparent 30%,#14232f40 55%,#14232ff0 75%),url('/colossus-faceoff.webp');background-size:100% 100%,100% auto;background-position:center,center 30%;background-repeat:no-repeat}
+        #app>#intro{background-image:linear-gradient(180deg,#102339aa 0%,#10233965 22%,#102339a5 54%,#102339ee 75%),url('/colossus-faceoff.webp');background-size:100% 100%,100% auto;background-position:center,center 28%;background-repeat:no-repeat}
+      }
+      @media (prefers-reduced-motion:reduce){#app>#loading .loading-track i{transition:none}}
+      #error{z-index:30}#error h1{font-size:clamp(28px,6vw,55px)}#error p{max-width:600px;line-height:1.6}#error button{border:0;background:#f0eddc;color:#17242a;padding:15px 25px;cursor:pointer}#error details{font-size:12px;max-width:100%;overflow-wrap:anywhere;margin-top:20px}
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="world" aria-label="A living island world explored by a growing humanoid Titan"></canvas>
+      <div id="vignette"></div>
+      <div id="loading" role="status" aria-live="polite"><span>COLOSSUS</span><p id="load-status">Connecting to Sandbox</p><div class="loading-track" role="progressbar" aria-label="Sandbox loading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="3"><i aria-hidden="true"></i></div></div>
+      <div id="error" hidden role="alert"><h1>The world could not start</h1><p id="error-text"></p><button onclick="location.reload()">Try again</button><details id="error-details" hidden><summary>Details</summary><p id="error-detail"></p></details></div>
+      <section id="intro" aria-label="Welcome to Colossus">
+        <header class="masthead"><a href="/" class="wordmark">COLOSSUS<span>AN EXPERIMENT IN SCALE</span></a><div class="edition"><span class="live-dot"></span> A LIVING WORLD <span class="edition-no">VOL. 01</span></div></header>
+        <div class="intro-main"><div class="eyebrow"><span></span> BEGIN HUMAN. BECOME SOMETHING MORE.</div><h1>THE WORLD<br>GETS <em>SMALLER.</em></h1><p class="intro-copy">Grow beyond the forest. Rise above the mountains.<br>Leave your weight on a world that remembers.</p><button id="begin" class="begin-button"><span>Enter the world</span><svg viewBox="0 0 24 24" width="23" height="23" fill="none"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="intro-footnote">FREE EXPLORATION <span>·</span> NO DESTINATION. ONLY GROWTH.</div></div>
+        <aside class="scale-card"><span class="tiny-label">A DIFFERENT PERSPECTIVE</span><div class="scale-line"><span>1.8<small>m</small></span><i></i><span>90<small>m</small></span></div><p>Same world. A very different you.</p></aside>
+        <footer class="intro-footer"><span>EVERY STEP HAS CONSEQUENCES</span><span class="intro-controls"><kbd>W A S D</kbd> MOVE <span> / </span><kbd>MOUSE</kbd> LOOK <span> / </span><kbd>SPACE</kbd> JUMP</span><button id="intro-sound" class="quiet-button">MUSIC ON <span>♫</span></button></footer>
+      </section>
+      <section id="hud" hidden aria-label="Game information">
+        <div id="damage-vignette" aria-hidden="true"></div>
+        <aside id="expedition-objective" hidden aria-label="Current objective"><header><span>EXPEDITION</span><output aria-label="Distance to objective"></output></header><div aria-live="polite"><h2></h2><p></p></div><p id="heartstone-hint" hidden aria-live="polite"></p><p id="watchpost-progress" hidden></p></aside>
+        <div id="objective-pin" hidden aria-hidden="true"></div>
+        <button type="button" id="rock-action" hidden>Lift rock</button><button type="button" id="sigil-action" hidden disabled aria-label="Tide Sigil · Find a sigil"><img id="sigil-icon" alt="" width="30" height="30"><span><strong>Tide Sigil</strong><small id="sigil-status">Find a sigil</small></span></button>
+        <header class="game-header"><div class="game-brand">COLOSSUS<span id="region">THE ARCHIPELAGO</span></div><div class="compass"><span>W</span><i></i><b id="heading">N</b><i></i><span>E</span></div><div class="header-actions"><button id="sound-toggle" class="icon-button" aria-label="Mute music" aria-pressed="true" title="Music on · mute music only">♫</button><button id="pause-toggle" class="icon-button" aria-label="Pause and open settings" title="Pause · Esc"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2"/></svg></button></div></header>
+        <div class="growth-panel"><div class="tiny-label"><span class="live-dot"></span> <span id="phase">HUMAN</span><span id="growth-label">GROWING</span></div><div class="height-value"><span id="height">1.8</span><small>METERS</small></div><div class="growth-track"><i id="growth-fill"></i></div><div class="mass-line"><span id="mass">75 kg</span><span id="power">LIGHT FOOTPRINT</span></div></div>
+        <section class="health-panel" aria-label="Your health"><div class="tiny-label">VITALITY <span id="health-numbers">600 / 600</span></div><div class="health-track" role="progressbar" id="health-bar" aria-label="Your health" aria-valuemin="0" aria-valuemax="600" aria-valuenow="600"><i id="health-fill"></i></div><div class="tiny-label shield-label">SHIELD <span id="shield-numbers">200 / 200</span></div><div class="health-track shield-track" role="progressbar" id="shield-bar" aria-label="Your shield" aria-valuemin="0" aria-valuemax="200" aria-valuenow="200"><i id="shield-fill"></i></div><div id="shield-state" class="shield-state">READY</div><p id="health-note">Smaller body. Greater endurance.</p><div class="tiny-label">STAMINA <span id="stamina-value">100%</span></div><div class="health-track stamina-track" id="stamina-bar" role="progressbar" aria-label="Sprint stamina" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i id="stamina-fill"></i></div></section>
+        <div class="size-controls" aria-label="Size controls"><button id="size-grow" aria-pressed="true">GROW <kbd>G</kbd></button><button id="size-hold" aria-pressed="false">HOLD <kbd>R</kbd></button><button id="size-shrink" aria-pressed="false">SHRINK <kbd>T</kbd></button></div>
+        <div class="combat-controls" aria-label="Combat controls"><button id="combat-punch">PUNCH <kbd>F</kbd></button><button id="combat-block">BLOCK <kbd>B</kbd></button><button id="combat-dodge">DODGE <kbd>Q</kbd></button></div>
+        <div id="target-lock-controls" aria-label="Target lock controls" hidden><div class="lock-actions"><button id="target-lock" type="button" aria-pressed="false" title="Lock nearest Titan · L">LOCK <kbd>L</kbd></button><button id="target-next" type="button" title="Switch target · K" disabled>NEXT <kbd>K</kbd></button></div><p id="target-lock-info"></p><span id="target-lock-a11y" class="lock-sr" role="status" aria-live="polite"></span></div>
+        <p id="fight-cue" role="status" hidden></p>
+        <div id="milestone" role="status"><span id="milestone-tag">TRANSFORMATION</span><h2 id="milestone-title"></h2><p id="milestone-copy"></p></div>
+        <div class="impact-feed" id="impact-feed" aria-live="polite"></div>
+        <div id="crosshair"><i></i><i></i></div><div id="locked-reticle" hidden aria-hidden="true"></div>
+        <div class="world-memory"><span class="tiny-label">THE WORLD REMEMBERS</span><p><strong id="footprints">0</strong> FOOTPRINTS <i>·</i> <strong id="fallen">0</strong> TREES FALLEN <i>·</i> <strong id="broken">0</strong> STRUCTURES</p></div>
+        <canvas id="minimap" width="180" height="180" aria-label="Island map and player position"></canvas>
+        <footer class="game-footer"><div id="control-hint"><span><kbd>W A S D</kbd> Camera-relative move</span><span><kbd>SHIFT</kbd> Run</span><span><kbd>SPACE</kbd> Jump</span><span><kbd>E</kbd> Stomp</span><span><kbd>DRAG</kbd> Orbit</span><span><kbd>G</kbd> Grow</span><span class="keyboard-turn-hint"><kbd>X</kbd> Center camera</span></div><button id="photo-toggle" class="quiet-button">HIDE HUD <kbd>H</kbd></button></footer>
+        <div id="touch-controls"><span id="mobile-gesture-hint">Drag to look · pinch to zoom</span><div id="joystick" aria-label="Movement joystick"><div id="stick"></div></div><div class="touch-actions"><button id="touch-punch" aria-label="Punch">PUNCH</button><button id="touch-block" aria-label="Hold to block">BLOCK</button><button id="touch-dodge" aria-label="Dodge">DODGE</button><button id="touch-stomp" aria-label="Stomp">STOMP</button><button id="touch-run" aria-label="Hold to sprint">RUN</button><button id="touch-jump" aria-label="Jump">JUMP</button></div></div>
+      </section>
+      <section id="pause" hidden aria-label="Pause menu"><div class="pause-inner"><span class="eyebrow">A MOMENT OF STILLNESS</span><h2>YOUR WORLD.<br>YOUR <em>SCALE.</em></h2><button id="resume" class="begin-button"><span>Keep exploring</span><span>↗</span></button><div class="setting"><label for="growth-rate">Growth pace</label><select id="growth-rate"><option value="1">Natural · about 5 minutes</option><option value="3">Accelerated · about 2 minutes</option><option value="0">Hold current size</option></select></div><div class="setting"><label for="height-slider">Explore at any size <span id="slider-height">1.8 m</span></label><input id="height-slider" type="range" min="1.8" max="90" value="1.8" step="0.1"><div class="range-labels"><span>HUMAN</span><span>COLOSSAL</span></div></div><div class="setting"><label for="quality">World detail</label><select id="quality"><option value="high">High</option><option value="balanced">Balanced</option><option value="low">Performance</option></select></div><div class="setting toggle-setting"><label for="shake">Camera vibration</label><input id="shake" type="checkbox" checked></div><div class="pause-links"><button id="visit-village">Visit a settlement ↗</button><button id="visit-coast">Visit the coast ↗</button><button id="restart">Begin again ↺</button></div><p class="pause-note">Exploration grows your body. Your mass grows faster.<br>Hold G to feel the transformation unfold.</p><button id="back-title" class="quiet-button">RETURN TO TITLE</button></div></section>
+      <div id="photo-note" hidden>Press H to bring the world’s story back.</div>
+      <section id="defeat" hidden aria-label="Defeated"><div><span class="tiny-label">YOUR WEIGHT REMAINS ON THE WORLD</span><h2>EVEN GIANTS<br><em>FALL.</em></h2><p id="defeat-copy">Take a breath. Rise again.</p><button id="respawn" class="begin-button">Rise again · return as human ↗</button></div></section>
+    </main>
+    <script>
+      (()=>{
+        let timer,finished=false,failed=false,progress=3;
+        const bar=document.querySelector('#loading .loading-track');
+        const fill=bar.querySelector('i');
+        function advance(value){
+          progress=Math.max(progress,Math.min(100,value));
+          fill.style.width=progress+'%';
+          bar.setAttribute('aria-valuenow',String(progress));
+        }
+        function stageProgress(message){
+          const s=String(message);
+          if(s.startsWith('Downloading graphics'))return 8;
+          if(s.startsWith('Shaping the archipelago'))return 12;
+          const octave=s.match(/Shaping islands · (\d+) of (\d+)/);
+          if(octave)return 12+Math.round(28*(Number(octave[1])-1)/Math.max(1,Number(octave[2])));
+          if(s.startsWith('Carving beaches'))return 42;
+          if(s.startsWith('Growing forests'))return 50;
+          if(s.startsWith('Building settlements'))return 57;
+          if(s.startsWith('Sculpting connected'))return 65;
+          if(s.startsWith('Finishing hands'))return 74;
+          if(s.startsWith('Painting the landscape'))return 81;
+          if(s.startsWith('Downloading and preparing physics'))return 89;
+          if(s.startsWith('Preparing your solo world')||s.startsWith('Opening your shared world'))return 96;
+          return progress;
+        }
+        const fail=(message,error)=>{
+          if(finished||failed)return;
+          failed=true;clearTimeout(timer);
+          document.getElementById('loading').hidden=true;
+          document.getElementById('error-text').textContent=message;
+          document.getElementById('error-detail').textContent=error?.message||String(error||'');
+          document.getElementById('error-details').hidden=!error;
+          document.getElementById('error').hidden=false;
+        };
+        window.__colossusLoading={
+          stage(message){if(finished||failed)return;advance(stageProgress(message));clearTimeout(timer);timer=setTimeout(()=>fail('Loading is taking too long. Check your connection and try again.',new Error('Startup stalled at: '+message)),45000);},
+          ready(){if(failed)return;advance(100);finished=true;clearTimeout(timer);document.getElementById('error').hidden=true;},
+          fail
+        };
+        window.addEventListener('error',event=>{
+          if(event.target?.tagName==='SCRIPT'||(event.target?.tagName==='LINK'&&event.target.href.startsWith(location.origin+'/')))fail('The game download was interrupted. Please try again.',new Error('Could not load '+(event.target.src||event.target.href)));
+          else if(event.error)fail('The world could not finish loading. Please try again.',event.error);
+        },true);
+        window.__colossusLoading.stage('Downloading the world…');
+      })();
+    </script>
+    <script type="module" src="/src/bootstrap.js"></script>
+  </body>
+</html>

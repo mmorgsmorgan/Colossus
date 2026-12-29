@@ -1,0 +1,12 @@
+node_modules
+dist/
+dist-*/
+.vercel/
+.env
+.env.*
+*.log
+*.pid
+.DS_Store
+coverage/
+playwright-report/
+test-results/

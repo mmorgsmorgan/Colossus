@@ -1,0 +1,23 @@
+/* Readable persistent journey tracker; no input interception or animated popups. */
+#island-journey{position:absolute;z-index:5;left:50%;top:70px;transform:translateX(-50%);width:min(350px,36vw);padding:9px 12px;color:#173249;background:#f8fcfbea;border:2px solid #182941;border-radius:8px 13px 8px 8px;box-shadow:3px 3px 0 #182941b0;pointer-events:none;font:700 11px/1.35 system-ui,sans-serif}
+#island-journey header,#island-journey .journey-row{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+#island-journey header{color:#526c7a;font-size:10px;letter-spacing:.04em;white-space:nowrap}
+#island-journey h2{font:850 14px/1.1 system-ui,sans-serif;margin:4px 0}
+#journey-count{font-size:11px;color:#3d5b70}
+.journey-pips{display:flex;gap:3px}
+.journey-pips i{width:10px;height:7px;display:block;border:1px solid #507185;border-radius:2px;background:#d4e2e7}
+.journey-pips i.complete{background:#438d6d;border-color:#276851}
+#island-journey p{margin:3px 0 0}.journey-hint{font-weight:850}.journey-detail{color:#526c7a;font-size:10px}
+#island-journey[data-phase=secured]{background:#e2f4dd;border-color:#356a4d}.journey-row h2{flex:1}
+#island-journey[data-phase=guardian],#island-journey[data-phase=omen]{background:#ffead4;border-color:#9a4b28}
+.solo-sandbox #island-journey:not([hidden])~#impact-feed{top:180px}
+@media(max-width:800px),(pointer:coarse){
+ #island-journey{top:245px;width:min(280px,73vw);padding:6px 8px;border-width:1.5px;box-shadow:2px 2px 0 #182941b0;font-size:10px}
+ #island-journey header,#island-journey .journey-detail{font-size:9px}#island-journey h2{font-size:12px}#journey-count{font-size:10px}
+ .solo-sandbox #island-journey:not([hidden])~#impact-feed{top:335px;width:min(270px,70vw)}
+}
+@media(max-height:520px) and (pointer:coarse){
+ #island-journey{top:49px;width:min(240px,32vw);font-size:9px;padding:5px 7px}
+ #island-journey header,#island-journey .journey-detail,#journey-count{font-size:8px}#island-journey h2{font-size:10px}.journey-pips i{width:8px;height:5px}
+ .solo-sandbox #island-journey:not([hidden])~#impact-feed{top:136px;width:min(200px,32vw)}
+}

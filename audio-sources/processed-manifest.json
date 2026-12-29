@@ -1,0 +1,861 @@
+[
+  {
+    "key": "grass",
+    "source": {
+      "key": "grass",
+      "author": "ChloePieterse",
+      "title": "Footsteps on grass",
+      "source": "https://freesound.org/people/ChloePieterse/sounds/764531/",
+      "download": "https://cdn.freesound.org/previews/764/764531_15688677-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "f5c81502b9a3ccc8c39e8602eca385894649ab61ca782ac9000b0ed0fb8e60f2",
+      "bytes": 353568,
+      "file": "audio-sources/grass-764531-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:13.136068+00:00"
+    },
+    "outputs": [
+      {
+        "file": "grass-1.wav",
+        "sha256": "a067c88632f4105b515702aa2bb62fd19b1394067c9a8b0e64ff00874b5bcc8f",
+        "excerptStart": 7.111,
+        "excerptEnd": 7.441,
+        "peakDbFS": -6.54,
+        "rmsDbFS": -30.61,
+        "midBandEnergyFraction": 0.374,
+        "duration": 0.33
+      },
+      {
+        "file": "grass-2.wav",
+        "sha256": "c46fb5ba5bb04cdd98fd2a1839b7decc03c51aaf1273b48666234c6405bd16b7",
+        "excerptStart": 11.551,
+        "excerptEnd": 11.881,
+        "peakDbFS": -8.75,
+        "rmsDbFS": -25.36,
+        "midBandEnergyFraction": 0.082,
+        "duration": 0.33
+      },
+      {
+        "file": "grass-3.wav",
+        "sha256": "0bd4dcc5f847d3221da93a99582255d745d08db1727afa648147e2aa96afc10f",
+        "excerptStart": 13.776,
+        "excerptEnd": 14.106,
+        "peakDbFS": -13.85,
+        "rmsDbFS": -29.69,
+        "midBandEnergyFraction": 0.139,
+        "duration": 0.33
+      },
+      {
+        "file": "grass-4.wav",
+        "sha256": "e37391b4d72c596bf343170f8d94db936af7703a2d660ea569f524310705b727",
+        "excerptStart": 14.841,
+        "excerptEnd": 15.171,
+        "peakDbFS": -14.48,
+        "rmsDbFS": -29.42,
+        "midBandEnergyFraction": 0.15,
+        "duration": 0.33
+      }
+    ]
+  },
+  {
+    "key": "sand",
+    "source": {
+      "key": "sand",
+      "author": "amholma",
+      "title": "Footsteps on Sand",
+      "source": "https://freesound.org/people/amholma/sounds/376797/",
+      "download": "https://cdn.freesound.org/previews/376/376797_6128004-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "866481beb18b7ed4950e01d67ba8f9a9ecf6cf19eec6fc61c70091c8d2c84c33",
+      "bytes": 597216,
+      "file": "audio-sources/sand-376797-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:30.156326+00:00"
+    },
+    "outputs": [
+      {
+        "file": "sand-1.wav",
+        "sha256": "71419f8105005b7a8e7c43d1c7156ae075a9d574b4ec3a332d0c75f7eb7a3186",
+        "excerptStart": 8.791,
+        "excerptEnd": 9.131,
+        "peakDbFS": -5.04,
+        "rmsDbFS": -19.11,
+        "midBandEnergyFraction": 0.742,
+        "duration": 0.34
+      },
+      {
+        "file": "sand-2.wav",
+        "sha256": "2bf17c055c48de4fd6856458a39a344f0c33b9fe735a0d6a698f8cbdfb657a7e",
+        "excerptStart": 13.686,
+        "excerptEnd": 14.026,
+        "peakDbFS": -7.14,
+        "rmsDbFS": -22.96,
+        "midBandEnergyFraction": 0.867,
+        "duration": 0.34
+      },
+      {
+        "file": "sand-3.wav",
+        "sha256": "f2e973a36dd73f77435d37bd2612b7adea8d0aa4b9530214471eb44527894ca2",
+        "excerptStart": 18.621,
+        "excerptEnd": 18.961,
+        "peakDbFS": -6.37,
+        "rmsDbFS": -21.05,
+        "midBandEnergyFraction": 0.832,
+        "duration": 0.34
+      },
+      {
+        "file": "sand-4.wav",
+        "sha256": "71da286fab1ec41be4bbe8940a3a4f8527bbf7aca79c4c4fdec0334756ebf9c4",
+        "excerptStart": 22.271,
+        "excerptEnd": 22.611,
+        "peakDbFS": -9.92,
+        "rmsDbFS": -25.77,
+        "midBandEnergyFraction": 0.83,
+        "duration": 0.34
+      }
+    ]
+  },
+  {
+    "key": "gravel",
+    "source": {
+      "key": "gravel",
+      "author": "IENBA",
+      "title": "Footsteps On Gravel",
+      "source": "https://freesound.org/people/IENBA/sounds/818562/",
+      "download": "https://cdn.freesound.org/previews/818/818562_9616576-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "e5a55799e76de63bba9b5d9f66e63210d0e70fb649402fa5cc7f3e9821eee1ea",
+      "bytes": 106752,
+      "file": "audio-sources/gravel-818562-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:11.997244+00:00"
+    },
+    "outputs": [
+      {
+        "file": "gravel-1.wav",
+        "sha256": "b831b06c0df5d76134c539db7701c53fe162d3903a197ebb85e22e3f4d6bc5a5",
+        "excerptStart": 0.016,
+        "excerptEnd": 0.316,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -25.77,
+        "midBandEnergyFraction": 0.943,
+        "duration": 0.3
+      },
+      {
+        "file": "gravel-2.wav",
+        "sha256": "736dad2c86b2c36a712a94743e41da9be9d1d2e3907b7e7753d16490b2149076",
+        "excerptStart": 0.616,
+        "excerptEnd": 0.916,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -22.24,
+        "midBandEnergyFraction": 0.985,
+        "duration": 0.3
+      },
+      {
+        "file": "gravel-3.wav",
+        "sha256": "d1ab58edbb651cfcfacd1121bebb81a27e4535abdb8e2b0cc1742ba6d04af918",
+        "excerptStart": 1.071,
+        "excerptEnd": 1.371,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -25.94,
+        "midBandEnergyFraction": 0.97,
+        "duration": 0.3
+      },
+      {
+        "file": "gravel-4.wav",
+        "sha256": "cf41bb25e9767be48785e89e2f0fdc8c5424af3dc4187b9c7b051bf8a84ed08d",
+        "excerptStart": 5.066,
+        "excerptEnd": 5.366,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -25.45,
+        "midBandEnergyFraction": 0.984,
+        "duration": 0.3
+      }
+    ]
+  },
+  {
+    "key": "stone",
+    "source": {
+      "key": "stone",
+      "author": "SecureSubset",
+      "title": "Footsteps - Stone, Rock, Concrete, Cement",
+      "source": "https://freesound.org/people/SecureSubset/sounds/813622/",
+      "download": "https://cdn.freesound.org/previews/813/813622_16752880-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "096ad8bc9a4cd8b7f1cdd2526f5dc6aa49a90d996f3332a43ae58219cc5f3b30",
+      "bytes": 102240,
+      "file": "audio-sources/stone-813622-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:10.749385+00:00"
+    },
+    "outputs": [
+      {
+        "file": "stone-1.wav",
+        "sha256": "40f0af4e3e8d99bf10df145a1d467cc8a57f071ee53f6e4b54871ce1e88ab86b",
+        "excerptStart": 0.021,
+        "excerptEnd": 0.331,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -28.45,
+        "midBandEnergyFraction": 0.597,
+        "duration": 0.31
+      },
+      {
+        "file": "stone-2.wav",
+        "sha256": "8630b7ed579e93901eb340ab4e55aab5f38c76d906ad51c03609ebeb18e9e66e",
+        "excerptStart": 1.031,
+        "excerptEnd": 1.341,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -25.3,
+        "midBandEnergyFraction": 0.539,
+        "duration": 0.31
+      },
+      {
+        "file": "stone-3.wav",
+        "sha256": "4f3439dd5e47a736baf9dd961d57fa678d479de1080b039fa448d34afa662e41",
+        "excerptStart": 2.196,
+        "excerptEnd": 2.506,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -25.97,
+        "midBandEnergyFraction": 0.645,
+        "duration": 0.31
+      },
+      {
+        "file": "stone-4.wav",
+        "sha256": "0f5ddfc6f9746fb2ff251515824831966076452beaf1f6db513d8ef1cbbeb812",
+        "excerptStart": 3.446,
+        "excerptEnd": 3.756,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -25.32,
+        "midBandEnergyFraction": 0.78,
+        "duration": 0.31
+      }
+    ]
+  },
+  {
+    "key": "snow",
+    "source": {
+      "key": "snow",
+      "author": "xkeril",
+      "title": "Footsteps on snow (clean)",
+      "source": "https://freesound.org/people/xkeril/sounds/611277/",
+      "download": "https://cdn.freesound.org/previews/611/611277_13504080-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "9b36865a7e69f5d2cab94102a36ac2f66a6b16dee8727dfe58c75f9d49154dd5",
+      "bytes": 1082880,
+      "file": "audio-sources/snow-611277-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:34.831601+00:00"
+    },
+    "outputs": [
+      {
+        "file": "snow-1.wav",
+        "sha256": "4b5ec272bbd8275cd7ddbd1d1997dbb30e6e38a654dfac3494d8ce8548cf59ca",
+        "excerptStart": 3.806,
+        "excerptEnd": 4.166,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -25.14,
+        "midBandEnergyFraction": 0.764,
+        "duration": 0.36
+      },
+      {
+        "file": "snow-2.wav",
+        "sha256": "2e59ce2192b3c67dd35fd838d991c6bb47cb9912c07462096acdddbb576adcef",
+        "excerptStart": 7.076,
+        "excerptEnd": 7.436,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -27.93,
+        "midBandEnergyFraction": 0.761,
+        "duration": 0.36
+      },
+      {
+        "file": "snow-3.wav",
+        "sha256": "083c8cc2c91d07eca0d78920fadbf362d19c650a7ddca018f119fb5389460b38",
+        "excerptStart": 13.146,
+        "excerptEnd": 13.506,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -27.18,
+        "midBandEnergyFraction": 0.627,
+        "duration": 0.36
+      },
+      {
+        "file": "snow-4.wav",
+        "sha256": "9012071911451a125f5e7a809357bf6179711fe6e417f84b133ec6313cb20c01",
+        "excerptStart": 22.931,
+        "excerptEnd": 23.291,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -26.32,
+        "midBandEnergyFraction": 0.812,
+        "duration": 0.36
+      }
+    ]
+  },
+  {
+    "key": "water",
+    "source": {
+      "key": "water",
+      "author": "ChristopherJngs",
+      "title": "Splashing Footsteps Shallow Water",
+      "source": "https://freesound.org/people/ChristopherJngs/sounds/861369/",
+      "download": "https://cdn.freesound.org/previews/861/861369_8154783-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "f9f67010299d84663bdaca507e1a9696fa2e659311c852db3d5e2b8b155c99e3",
+      "bytes": 221359,
+      "file": "audio-sources/water-861369-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:21.066867+00:00"
+    },
+    "outputs": [
+      {
+        "file": "water-1.wav",
+        "sha256": "731a73f7f0d0d9c61813c020e163122f5315bfc1bb7c96859c1259dce0ed7643",
+        "excerptStart": 0.956,
+        "excerptEnd": 1.436,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -23.45,
+        "midBandEnergyFraction": 0.891,
+        "duration": 0.48
+      },
+      {
+        "file": "water-2.wav",
+        "sha256": "6dec4b18e1b348d10275d475bde406ba21ae866a9f4b35a6ecf3fffd4141d744",
+        "excerptStart": 1.486,
+        "excerptEnd": 1.966,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -25.43,
+        "midBandEnergyFraction": 0.902,
+        "duration": 0.48
+      },
+      {
+        "file": "water-3.wav",
+        "sha256": "fe0b750c4d67e033db631b6c21f7811a57e1de3f20eaf10f0cefa22d06a9c675",
+        "excerptStart": 3.571,
+        "excerptEnd": 4.051,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -22.69,
+        "midBandEnergyFraction": 0.368,
+        "duration": 0.48
+      },
+      {
+        "file": "water-4.wav",
+        "sha256": "82b173c922a1093931b78081e7e5ddb486690c4388dcd79066b29fb23e52c636",
+        "excerptStart": 4.651,
+        "excerptEnd": 5.131,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -29.88,
+        "midBandEnergyFraction": 0.647,
+        "duration": 0.48
+      }
+    ]
+  },
+  {
+    "key": "punch",
+    "source": {
+      "key": "punch",
+      "author": "MuteLoops",
+      "title": "Damp Sock Body Hits.wav",
+      "source": "https://freesound.org/people/MuteLoops/sounds/520943/",
+      "download": "https://cdn.freesound.org/previews/520/520943_9864143-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "ef4236431fdc3f06b4abf9bcab9befe9c52253f2e56f64f4c4dd3b75ff98f3ed",
+      "bytes": 335507,
+      "file": "audio-sources/punch-520943-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:24.247188+00:00"
+    },
+    "outputs": [
+      {
+        "file": "punch-1.wav",
+        "sha256": "b85e4f95f79ef1902cf27e299624662cc1dbe05b8af84cf5e281ca8afbfcf6d0",
+        "excerptStart": 2.516,
+        "excerptEnd": 2.756,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -31.62,
+        "midBandEnergyFraction": 0.697,
+        "duration": 0.24
+      },
+      {
+        "file": "punch-2.wav",
+        "sha256": "df575cbc72c8883116ef7d1d596b85d66060ca8fe86b31e240c20b033784fe15",
+        "excerptStart": 3.471,
+        "excerptEnd": 3.711,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -28.06,
+        "midBandEnergyFraction": 0.701,
+        "duration": 0.24
+      },
+      {
+        "file": "punch-3.wav",
+        "sha256": "24eed31a4854835139b90b56ea4e05126fecbe67b29f89ebf83d55ec5ca51122",
+        "excerptStart": 10.251,
+        "excerptEnd": 10.491,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -17.69,
+        "midBandEnergyFraction": 0.01,
+        "duration": 0.24
+      },
+      {
+        "file": "punch-4.wav",
+        "sha256": "ef2cc4b0f719a72dd96f5b4e9cafdcb1689849f2e502e8e109f6d7a8d32f7741",
+        "excerptStart": 13.401,
+        "excerptEnd": 13.641,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -25.61,
+        "midBandEnergyFraction": 0.099,
+        "duration": 0.24
+      }
+    ]
+  },
+  {
+    "key": "fabric",
+    "source": {
+      "key": "fabric",
+      "author": "Sheyvan",
+      "title": "Impact: Fabric 1",
+      "source": "https://freesound.org/people/Sheyvan/sounds/486396/",
+      "download": "https://cdn.freesound.org/previews/486/486396_3248005-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "27e3a89b5c43ec7a52d66df0ff8573510522281491ee22e980bf94f472ac680b",
+      "bytes": 151008,
+      "file": "audio-sources/fabric-486396-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:40.295335+00:00"
+    },
+    "outputs": [
+      {
+        "file": "fabric-1.wav",
+        "sha256": "30ed244b1c9e32b34302e856fd573712f86e3a866b157186082e9ca7e8649c56",
+        "excerptStart": 0.986,
+        "excerptEnd": 1.286,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -24.36,
+        "midBandEnergyFraction": 0.367,
+        "duration": 0.3
+      },
+      {
+        "file": "fabric-2.wav",
+        "sha256": "91b1213367cb11f5ae6eab0e3d86fb4713f10a1567bec1f7ccfadd7bcb2f3dfd",
+        "excerptStart": 2.986,
+        "excerptEnd": 3.286,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -21.72,
+        "midBandEnergyFraction": 0.295,
+        "duration": 0.3
+      },
+      {
+        "file": "fabric-3.wav",
+        "sha256": "11cc023f00c098ea92bd9e9ae47643542025df2370193924a8b14ff53c1f1331",
+        "excerptStart": 3.986,
+        "excerptEnd": 4.286,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -24.76,
+        "midBandEnergyFraction": 0.383,
+        "duration": 0.3
+      },
+      {
+        "file": "fabric-4.wav",
+        "sha256": "65820068bed91c1c5c51573667dd24f70f42d60832e03ca80f7bb70d02eed1ba",
+        "excerptStart": 6.986,
+        "excerptEnd": 7.286,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -23.94,
+        "midBandEnergyFraction": 0.29,
+        "duration": 0.3
+      }
+    ]
+  },
+  {
+    "key": "whoosh",
+    "source": {
+      "key": "whoosh",
+      "author": "Sadiquecat",
+      "title": "Stick - Whoosh 16 (sharp punch)",
+      "source": "https://freesound.org/people/Sadiquecat/sounds/802458/",
+      "download": "https://cdn.freesound.org/previews/802/802458_5287430-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "04765027e2e9a58b9a4841b0c7a14773b9eebf76c22678fadbf88b4f4d1b384c",
+      "bytes": 7200,
+      "file": "audio-sources/whoosh-802458-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:28.472453+00:00"
+    },
+    "outputs": [
+      {
+        "file": "whoosh-1.wav",
+        "sha256": "a8b48937b20aba38841d8f3ec59a2b02d5ede9ed6b37bb37c046f931a59aacd4",
+        "excerptStart": 0.046,
+        "excerptEnd": 0.217,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -15.95,
+        "midBandEnergyFraction": 0.009,
+        "duration": 0.171
+      }
+    ]
+  },
+  {
+    "key": "cloth",
+    "source": {
+      "key": "cloth",
+      "author": "khenshom",
+      "title": "Fabric Rustle and Shuffle - Foley - Various sounds",
+      "source": "https://freesound.org/people/khenshom/sounds/527698/",
+      "download": "https://cdn.freesound.org/previews/527/527698_6652872-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "dad3362ab571a170ae7e81989f76bb93f9504a4bcd1a1c91b06c4587ff3fca5f",
+      "bytes": 1012032,
+      "file": "audio-sources/cloth-527698-public-preview.mp3",
+      "retrieved": "2026-12-26T12:10:10.455439+00:00"
+    },
+    "outputs": [
+      {
+        "file": "cloth-1.wav",
+        "sha256": "fb1c01020a43abf7494a32df004230642e38ef955ca4856b1877e238390a5c7d",
+        "excerptStart": 20.416,
+        "excerptEnd": 20.746,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -19.76,
+        "midBandEnergyFraction": 0.26,
+        "duration": 0.33
+      },
+      {
+        "file": "cloth-2.wav",
+        "sha256": "27aaac87b1dbd9441836971e7adef9b00d2411488428f1944e9bfc47c5a9534b",
+        "excerptStart": 21.946,
+        "excerptEnd": 22.276,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -17.9,
+        "midBandEnergyFraction": 0.443,
+        "duration": 0.33
+      },
+      {
+        "file": "cloth-3.wav",
+        "sha256": "ebec64fb39102defb4cbb7929c8398c348b754c4f522cc1fbfcf4b4a553bdcc9",
+        "excerptStart": 22.296,
+        "excerptEnd": 22.626,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -16.85,
+        "midBandEnergyFraction": 0.328,
+        "duration": 0.33
+      },
+      {
+        "file": "cloth-4.wav",
+        "sha256": "014c98986b3feb736dfaa4e86574abadd089da6a703bdb3220a315aa16945726",
+        "excerptStart": 23.326,
+        "excerptEnd": 23.656,
+        "peakDbFS": -4.44,
+        "rmsDbFS": -17.05,
+        "midBandEnergyFraction": 0.196,
+        "duration": 0.33
+      }
+    ]
+  },
+  {
+    "key": "debris",
+    "source": {
+      "key": "debris",
+      "author": "iwanPlays",
+      "title": "Bricks/Stones/Rocks/Gravel Falling",
+      "source": "https://freesound.org/people/iwanPlays/sounds/567249/",
+      "download": "https://cdn.freesound.org/previews/567/567249_7108319-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "6fdc4ecbc4c1140d9354a64575892f57a5d476cf8b8421fdd2daa90a401342e4",
+      "bytes": 118783,
+      "file": "audio-sources/debris-567249-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:37.019244+00:00"
+    },
+    "outputs": [
+      {
+        "file": "debris-1.wav",
+        "sha256": "9b024091a635f521fb919a78f9457bca041a1ddcca9e880ed428b3b0861dcd3d",
+        "excerptStart": 0.006,
+        "excerptEnd": 1.306,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -18.27,
+        "midBandEnergyFraction": 0.689,
+        "duration": 1.3
+      },
+      {
+        "file": "debris-2.wav",
+        "sha256": "b20487a8a389c45f33b2ba3a7408e813283efd0316de78154deff8ecd88ead17",
+        "excerptStart": 1.811,
+        "excerptEnd": 3.111,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -21.37,
+        "midBandEnergyFraction": 0.837,
+        "duration": 1.3
+      },
+      {
+        "file": "debris-3.wav",
+        "sha256": "a133158d6a28f13cd6710ecc376661b8a572460aba75a122729d8a1f4bfe2e3c",
+        "excerptStart": 2.741,
+        "excerptEnd": 4.041,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -26.89,
+        "midBandEnergyFraction": 0.768,
+        "duration": 1.3
+      }
+    ]
+  },
+  {
+    "key": "rumble",
+    "source": {
+      "key": "rumble",
+      "author": "betostado99",
+      "title": "Earthquake rumble",
+      "source": "https://freesound.org/people/betostado99/sounds/719551/",
+      "download": "https://cdn.freesound.org/previews/719/719551_13751957-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "ad7e3d1405e00e1059fdb02a0f06aa82c82debca2328aa11ac89575268bdce71",
+      "bytes": 326760,
+      "file": "audio-sources/rumble-719551-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:39.634881+00:00"
+    },
+    "outputs": [
+      {
+        "file": "rumble-1.wav",
+        "sha256": "26e6f6a432fa4aae9123b62837a365e5ced50c1ac40efe38e24b2bdbbd65afd7",
+        "excerptStart": 2.381,
+        "excerptEnd": 4.181,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -15.55,
+        "midBandEnergyFraction": 0.002,
+        "duration": 1.8
+      },
+      {
+        "file": "rumble-2.wav",
+        "sha256": "f52014787094eb510b6af1d725baaf053fa4e851f2025329def21d4a362a8903",
+        "excerptStart": 7.056,
+        "excerptEnd": 8.856,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -13.84,
+        "midBandEnergyFraction": 0.002,
+        "duration": 1.8
+      },
+      {
+        "file": "rumble-3.wav",
+        "sha256": "6fd91ab2e5c914e62ba9de6e25d73f873b1ada12888aa6ce60bdde0bc49e85cd",
+        "excerptStart": 10.506,
+        "excerptEnd": 12.306,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -19.23,
+        "midBandEnergyFraction": 0.002,
+        "duration": 1.8
+      }
+    ]
+  },
+  {
+    "key": "stone-lift",
+    "source": {
+      "key": "stone-lift",
+      "author": "CheatinSloth",
+      "title": "Heavy Stone Scraping, Being Dragged",
+      "source": "https://freesound.org/people/CheatinSloth/sounds/738784/",
+      "download": "https://cdn.freesound.org/previews/738/738784_13230621-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "78fffecad254912aa81e0c7669ffd4f5939f45380e438169d128afa5ead6bd3b",
+      "bytes": 654672,
+      "file": "audio-sources/stone-lift-738784-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:47.349457+00:00"
+    },
+    "outputs": [
+      {
+        "file": "stone-lift-1.wav",
+        "sha256": "40735855e0fd8f37ccd0e9fa39a52c38c598672bc91c2febfb2443d05b58d123",
+        "excerptStart": 8.301,
+        "excerptEnd": 8.881,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -18.79,
+        "midBandEnergyFraction": 0.416,
+        "duration": 0.58
+      },
+      {
+        "file": "stone-lift-2.wav",
+        "sha256": "5facc2a7c391b8d6923cdbffbb61606321b76081f07c8b87e4476f717d0113c7",
+        "excerptStart": 16.986,
+        "excerptEnd": 17.566,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -21.66,
+        "midBandEnergyFraction": 0.296,
+        "duration": 0.58
+      },
+      {
+        "file": "stone-lift-3.wav",
+        "sha256": "a252b18b4a4237636f2efe9de38b6833c61e16e491a0886933fa1160be3583f4",
+        "excerptStart": 22.351,
+        "excerptEnd": 22.931,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -19.65,
+        "midBandEnergyFraction": 0.363,
+        "duration": 0.58
+      },
+      {
+        "file": "stone-lift-4.wav",
+        "sha256": "747c57a43c5daa6631034fb4090e6380bd69d8d786d2dab4f3f6a4147825d3b6",
+        "excerptStart": 26.986,
+        "excerptEnd": 27.566,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -19.01,
+        "midBandEnergyFraction": 0.327,
+        "duration": 0.58
+      }
+    ]
+  },
+  {
+    "key": "landing",
+    "source": {
+      "key": "landing",
+      "author": "Macif",
+      "title": "Thump.wav",
+      "source": "https://freesound.org/people/Macif/sounds/207824/",
+      "download": "https://cdn.freesound.org/previews/207/207824_3035766-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "4e24629effaba0693cb660a608df7f5298ec0edc2718191715ab8ec49dd54398",
+      "bytes": 30579,
+      "file": "audio-sources/landing-207824-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:43.763164+00:00"
+    },
+    "outputs": [
+      {
+        "file": "landing-1.wav",
+        "sha256": "b487f38628fb88e0246d94b9076b2d337ff5d832b61822049123ed5161c31c09",
+        "excerptStart": 0.116,
+        "excerptEnd": 0.766,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -17.2,
+        "midBandEnergyFraction": 0.029,
+        "duration": 0.65
+      }
+    ]
+  },
+  {
+    "key": "surf",
+    "source": {
+      "key": "surf",
+      "author": "paulprit",
+      "title": "Ocean Waves Crashing Again Rocks",
+      "source": "https://freesound.org/people/paulprit/sounds/812137/",
+      "download": "https://cdn.freesound.org/previews/812/812137_8682843-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "ce292011276bc0e1c82d2a8d114ba31d3ef2f31b7ddd692dea558eec7ce19efd",
+      "bytes": 1492608,
+      "file": "audio-sources/surf-812137-public-preview.mp3",
+      "retrieved": "2026-12-26T12:10:09.419717+00:00"
+    },
+    "outputs": [
+      {
+        "file": "surf-loop.mp3",
+        "sha256": "32021ff35205350890b36ebc91861943348ec93d4986a7ac72bd37f7b70e2bb2",
+        "slicing": "22-second seam crossfade",
+        "peakDbFS": -6.29,
+        "rmsDbFS": -27.01,
+        "midBandEnergyFraction": 0.574,
+        "duration": 21.2
+      }
+    ]
+  },
+  {
+    "key": "wind",
+    "source": {
+      "key": "wind",
+      "author": "bruno.auzet",
+      "title": "silent windy pine forest.wav",
+      "source": "https://freesound.org/people/bruno.auzet/sounds/670307/",
+      "download": "https://cdn.freesound.org/previews/670/670307_11519060-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "a2ead39d080b346c46ed237adc46e83f747d19a81345f74a5e5d115be5f131ac",
+      "bytes": 7414560,
+      "file": "audio-sources/wind-670307-public-preview.mp3",
+      "retrieved": "2026-12-26T12:12:05.376674+00:00"
+    },
+    "outputs": [
+      {
+        "file": "wind-loop.mp3",
+        "sha256": "d51012d16a02041c8b053106cc3ba038e26a03fb9d9bb2b1f3c8c38ea6c6f537",
+        "slicing": "22-second seam crossfade",
+        "peakDbFS": -6.4,
+        "rmsDbFS": -21.4,
+        "midBandEnergyFraction": 0.759,
+        "duration": 21.2
+      }
+    ]
+  },
+  {
+    "key": "jump",
+    "source": {
+      "key": "jump",
+      "author": "alegemaate",
+      "title": "Human Impact on Ground",
+      "source": "https://freesound.org/people/alegemaate/sounds/364690/",
+      "download": "https://cdn.freesound.org/previews/364/364690_2531187-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "01e07eee0cd29c6d441829da8361c8048d2aba32ebf74a60230baed731902cf9",
+      "bytes": 23901,
+      "file": "audio-sources/jump-364690-public-preview.mp3",
+      "retrieved": "2026-12-26T12:09:52.029632+00:00"
+    },
+    "outputs": [
+      {
+        "file": "jump-1.wav",
+        "sha256": "37ccf90dcf767d6b282a4ce4d91848a328f91154606144f495319a4f43533f5c",
+        "excerptStart": 0.111,
+        "excerptEnd": 0.591,
+        "peakDbFS": -2.62,
+        "rmsDbFS": -19.47,
+        "midBandEnergyFraction": 0.023,
+        "duration": 0.48
+      }
+    ]
+  },
+  {
+    "key": "music",
+    "source": {
+      "key": "music",
+      "author": "SignatureSoundsOrg",
+      "title": "Experimental_Loop_Em_122BPM_9",
+      "source": "https://freesound.org/people/SignatureSoundsOrg/sounds/882301/",
+      "download": "https://cdn.freesound.org/previews/882/882301_19205925-hq.mp3",
+      "sourceFormat": "Official publicly embedded HQ MP3 preview (not the login-only original WAV)",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "91931c46efc7a7e14baf41bedc6f7c11554e7e7fce28739671859a787f599f01",
+      "bytes": 1581991,
+      "file": "audio-sources/music-882301-public-preview.mp3",
+      "retrieved": "2026-12-26T12:10:28.677846+00:00"
+    },
+    "outputs": [
+      {
+        "file": "music-loop.mp3",
+        "sha256": "3852cb83a4783d5f5d6c602d4c4576cd2a1921870ebaf16a3d35eb990dc1e124",
+        "slicing": "original public-domain loop, seam crossfade",
+        "peakDbFS": -4.55,
+        "rmsDbFS": -21.77,
+        "midBandEnergyFraction": 0.984,
+        "duration": 68.052
+      }
+    ]
+  }
+]

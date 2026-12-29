@@ -1,0 +1,63 @@
+.controller-settings{margin-top:28px;padding:23px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#pause{z-index:50}
+.pause-inner{padding-bottom:90px;scroll-padding:24px 0 70px}
+.controller-settings h3{font:600 25px var(--display);letter-spacing:.07em;margin:0 0 11px}
+.controller-status{font:10px/1.6 var(--mono);color:var(--paper);margin:0 0 5px}
+.controller-device{font:8px/1.6 var(--mono);color:#f0eddc80;overflow-wrap:anywhere;margin:0 0 12px}
+.controller-explanation{font-size:10px;line-height:1.7;color:#f0eddc90;margin:10px 0 15px}
+.controller-settings .setting{padding:13px 0}
+.controller-settings .setting label{font-size:10px}
+.controller-small-button,.controller-map-button{font:9px var(--mono);border:1px solid var(--line);background:#f0eddc09;color:var(--paper);padding:11px 13px;min-height:37px}
+.controller-small-button{margin-top:10px}
+.controller-small-button:disabled{cursor:default}
+.controller-map-button{min-width:66px;padding:8px 11px}
+.controller-mappings{margin:19px 0;border-top:1px solid var(--line);padding-top:14px}
+.controller-mappings summary{font:10px var(--mono);color:var(--paper);cursor:pointer;padding:7px 0}
+.controller-mapping-row{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:9px 0;border-bottom:1px solid #f0eddc14;font-size:10px}
+.controller-fixed-mappings{font:9px/1.8 var(--mono);color:#f0eddc90;margin-top:15px}
+.controller-remap-note{position:sticky;bottom:0;border:1px solid var(--orange);background:#1c2e32;padding:13px;font:10px/1.6 var(--mono);color:var(--paper)}
+.controller-badge{position:fixed;left:30px;bottom:90px;z-index:12;font:8px var(--mono);color:var(--paper);background:#17292dcc;border:1px solid var(--line);padding:9px 12px}
+.controller-badge[data-playing=true]{top:68px;bottom:auto}
+.controller-toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);z-index:100;max-width:min(90vw,500px);padding:13px 17px;background:#17292df5;border:1px solid #f0eddc40;box-shadow:0 7px 30px #0003;font:10px/1.6 var(--mono);color:var(--paper);pointer-events:none}
+.controller-menu-hint{position:fixed;bottom:12px;right:20px;z-index:75;max-width:90vw;font:8px/1.6 var(--mono);background:#17292dec;border:1px solid var(--line);padding:8px 12px;color:var(--paper);pointer-events:none}
+.controller-dialog{position:fixed;inset:0;z-index:70;display:flex;justify-content:center;align-items:center;background:#11232bd9;padding:24px}
+.controller-dialog-inner{width:min(100%,480px);max-height:calc(100dvh - 48px);overflow:auto;scroll-padding:24px 0 60px;background:#17292d;border:1px solid var(--line);padding:23px 30px 65px}
+.controller-dialog .controller-settings{border-top:0;margin-top:15px}
+.controller-focus{outline:2px solid var(--orange)!important;outline-offset:4px!important}
+.controller-pressed{background:var(--orange)!important;color:#17242a!important}
+.controller-intro-open{margin-top:13px;pointer-events:auto}
+.join-options input{pointer-events:auto}
+.controller-key-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.controller-key{padding:12px 5px;background:#f0eddc09;color:var(--paper);border:1px solid var(--line);font:12px var(--mono);min-height:44px}
+.controller-key-wide{grid-column:span 2;font-size:10px}
+.controller-name-preview{display:block;min-height:45px;padding:13px;margin:15px 0 22px;border:1px solid var(--line);font:13px var(--mono);overflow-wrap:anywhere}
+.controller-keyboard h3{font:600 28px var(--display);margin:8px 0}
+html[data-input-mode=gamepad] #touch-controls{display:none!important}
+html[data-input-mode=gamepad] .begin-button{gap:18px}
+html[data-input-mode=gamepad] #control-hint{display:flex}
+html[data-input-mode=gamepad] .keyboard-turn-hint{display:none}
+html[data-input-mode=gamepad] #photo-note{animation:none;color:var(--paper)}
+html[data-input-mode=gamepad] .controller-button-hint{margin:0 0 0 7px}
+html[data-input-mode=gamepad] kbd[data-gamepad-control]{white-space:nowrap;min-width:21px;text-align:center}
+html[data-input-mode=gamepad] kbd[data-family=playstation]{font-size:11px}
+html[data-input-mode=gamepad] kbd[data-pad-button="0"]{border-color:#a3c6a1;color:#c0dfbd}
+html[data-input-mode=gamepad] kbd[data-pad-button="1"]{border-color:#cf9a8b;color:#efbcae}
+html[data-input-mode=gamepad] kbd[data-pad-button="2"]{border-color:#93b7cf;color:#c5e0f1}
+html[data-input-mode=gamepad] kbd[data-pad-button="3"]{border-color:#c7bc8b;color:#e4d8a4}
+@media(max-width:700px),(pointer:coarse){
+  .controller-badge{left:16px;bottom:64px;font-size:7px;padding:7px 9px}
+  .controller-badge[data-playing=true]{top:64px;bottom:auto}
+  .controller-dialog{padding:14px}
+  .controller-dialog-inner{padding:18px 22px 30px;max-height:calc(100dvh - 28px)}
+  .controller-toast{bottom:18px;font-size:9px;width:max-content}
+  .controller-menu-hint{right:10px;bottom:8px;font-size:7px}
+  html[data-input-mode=gamepad] .combat-controls{left:16px;right:16px;top:244px;display:flex;gap:5px;flex-wrap:wrap}
+  html[data-input-mode=gamepad] .combat-controls>button{display:inline-flex;align-items:center;padding:9px 8px;font-size:7px}
+  html[data-input-mode=gamepad] .combat-controls kbd,html[data-input-mode=gamepad] .size-controls kbd{display:inline-block;font-size:7px;margin-left:5px}
+  html[data-input-mode=gamepad] .game-footer{left:16px;right:16px;justify-content:space-between}
+  html[data-input-mode=gamepad] #control-hint{gap:7px;overflow-x:auto;max-width:calc(100vw - 105px);font-size:6px}
+  html[data-input-mode=gamepad] #control-hint>span{white-space:nowrap}
+  html[data-input-mode=gamepad] #control-hint kbd{font-size:6px;padding:3px;margin-right:3px}
+}
+@media(hover:hover){.controller-small-button:hover,.controller-map-button:hover,.controller-key:hover{background:#f0eddc16}}
+@media(max-height:740px){.intro-main{top:21%;max-height:calc(100dvh - 210px);overflow:auto;padding-right:8px;padding-bottom:12px;pointer-events:auto}}

@@ -1,0 +1,26 @@
+{
+  "name": "colossus-solo",
+  "version": "5.2.1",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/build.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test --test-concurrency=2 tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.3",
+    "three": "^0.180.0"
+  },
+  "overrides": {
+    "tar": "^7.5.21"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.0",
+    "vite": "^6.4.1"
+  }
+}

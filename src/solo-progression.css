@@ -1,0 +1,14 @@
+.secondary-modes{font:700 11px/1.5 system-ui,sans-serif;color:#e5f4f7;max-width:100%;flex-basis:100%}
+.secondary-modes summary{cursor:pointer;min-height:35px;display:flex;align-items:center;gap:5px}
+.secondary-modes summary::before{content:'+';font-weight:900}.secondary-modes[open] summary::before{content:'−'}
+.secondary-modes button{margin:0 14px 0 0;min-height:40px}
+#guardian-rewards{margin:16px 0;border:1px solid #b0c6c8;border-radius:8px;padding:9px 11px;background:#edf7f7;color:#213c4e;font:650 12px/1.5 system-ui,sans-serif}
+#guardian-rewards summary{font-weight:850;cursor:pointer;min-height:40px;padding:10px 0}
+#guardian-reward-summary{font-size:12px;color:#285970;margin:6px 0 12px}
+#guardian-rewards label{display:block;font-size:11px;margin:6px 0}
+.waystone-row{display:flex;gap:8px;align-items:stretch}
+#guardian-rewards select,#guardian-travel,#guardian-reset{font:750 11px system-ui,sans-serif;min-height:44px;border:1px solid #809ea9;border-radius:6px;padding:7px 10px;background:#fafdfe;color:#1d4052}
+#guardian-rewards select{min-width:0;flex:1}#guardian-travel{background:#c7efd8;color:#174f35}
+#guardian-rewards button:disabled,#guardian-rewards select:disabled{opacity:.5;cursor:default}
+#guardian-reset{color:#9c432d;background:#f9ede6;margin:8px 0 2px;width:100%;touch-action:manipulation}
+.guardian-save-note{font-size:10px;color:#517483}
